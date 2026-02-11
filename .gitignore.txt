@@ -1,0 +1,15 @@
+# Ignore Eclipse metadata everywhere
+**/.metadata/
+
+# Ignore Node
+node_modules/
+
+# Ignore Java build
+target/
+
+# Ignore IDE
+.vscode/
+.idea/
+
+# Ignore env
+.env

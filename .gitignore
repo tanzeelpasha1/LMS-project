@@ -1,0 +1,16 @@
+# Ignore Eclipse workspace files
+Backend/.metadata/
+.metadata/
+
+# Node modules
+node_modules/
+
+# Java / Maven / Gradle
+target/
+build/
+
+# Frontend build
+dist/
+
+# Environment
+.env
